@@ -1,0 +1,4 @@
+symbol,record_date,offer_opens,offer_closes,last_price,buyback_price,acceptance_ratio,source_note
+MERIDIANFN,2026-11-13,2026-11-24,2026-12-04,212.40,,,Letter of offer (sample)
+SAHYADRICE,2026-11-06,2026-11-17,2026-11-23,1281.00,1450.00,0.20,Buyback letter of offer (sample)
+DHRUVAUTO,2026-12-08,2026-12-16,2026-12-30,468.00,,,Letter of offer (sample)

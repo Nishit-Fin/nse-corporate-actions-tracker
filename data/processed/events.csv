@@ -1,0 +1,18 @@
+event_id,symbol,company,purpose,event_type,category,face_value,ex_date,record_date,cash_per_share,ratio_new,ratio_held,old_face_value,new_face_value,issue_price,needs_review,review_reason
+INDUSCABLE-20260828-DIV,INDUSCABLE,Indus Cables Limited,Annual General Meeting/Dividend - Rs 4 Per Share,CASH_DIVIDEND,MANDATORY,5,2026-08-28,2026-08-28,4.0,,,,,,NO,
+KESTRELGRD-20260918-DIV,KESTRELGRD,Kestrel Grid Limited,Interim Dividend - Rs 8 Per Share,CASH_DIVIDEND,MANDATORY,10,2026-09-18,2026-09-18,8.0,,,,,,NO,
+VEDHAPHARM-20260925-DIV,VEDHAPHARM,Vedha Pharma Limited,Final Dividend - Rs 2.50 Per Share And Special Dividend - Re 1 Per Share,CASH_DIVIDEND,MANDATORY,1,2026-09-25,2026-09-25,3.5,,,,,,NO,
+ORBITALSAT-20261009-BON,ORBITALSAT,Orbital Satcom Limited,Bonus 1:2,BONUS,MANDATORY,10,2026-10-09,2026-10-09,,1.0,2.0,,,,NO,
+TARANGBATT-20261016-SPL,TARANGBATT,Tarang Batteries Limited,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,SPLIT,MANDATORY,10,2026-10-16,2026-10-16,,,,10.0,2.0,,NO,
+PRAYAGFOOD-20261030-CON,PRAYAGFOOD,Prayag Foods Limited,Consolidation Of Shares - From Re 1/- Per Share To Rs 10/- Per Share,CONSOLIDATION,MANDATORY,1,2026-10-30,2026-10-30,,,,1.0,10.0,,NO,
+ORBITALSAT-20261106-DIV,ORBITALSAT,Orbital Satcom Limited,Interim Dividend - Re 0.50 Per Share,CASH_DIVIDEND,MANDATORY,10,2026-11-06,2026-11-06,0.5,,,,,,NO,
+SAHYADRICE-20261106-BBK,SAHYADRICE,Sahyadri Cements Limited,Buy Back,BUYBACK,VOLUNTARY,10,2026-11-06,2026-11-06,,,,,,,NO,
+MERIDIANFN-20261113-RTS,MERIDIANFN,Meridian Finserv Limited,Rights 1:6 @ Premium Rs 140/-,RIGHTS,VOLUNTARY,10,2026-11-13,2026-11-13,,1.0,6.0,,,150.0,NO,
+VEDHAPHARM-20261113-BON,VEDHAPHARM,Vedha Pharma Limited,Bonus 3:5,BONUS,MANDATORY,1,2026-11-13,2026-11-13,,3.0,5.0,,,,NO,
+KESTRELGRD-20261120-DIV,KESTRELGRD,Kestrel Grid Limited,Interim Dividend - Rs 6 Per Share,CASH_DIVIDEND,MANDATORY,10,2026-11-20,2026-11-20,6.0,,,,,,NO,
+ZENITHTEX-20261120-RTS,ZENITHTEX,Zenith Textiles Limited,Rights 1:4 @ Premium Rs 30/-,RIGHTS,VOLUNTARY,10,2026-11-20,2026-11-20,,1.0,4.0,,,40.0,NO,
+HIMGIRIPOW-20261127-DIV,HIMGIRIPOW,Himgiri Power Limited,Dividend - Rs 12 Per Share,CASH_DIVIDEND,MANDATORY,10,2026-11-27,2026-11-27,12.0,,,,,,NO,
+NOVALOGIX-20261204-MTG,NOVALOGIX,Novalogix Limited,Extra Ordinary General Meeting,MEETING,INFO_ONLY,2,,2026-12-04,,,,,,,NO,
+DHRUVAUTO-20261208-RTS,DHRUVAUTO,Dhruv Auto Limited,Rights 3:20 @ Rs 410/-,RIGHTS,VOLUNTARY,10,2026-12-08,2026-12-08,,3.0,20.0,,,410.0,NO,
+KAVERICHEM-20261211-DEM,KAVERICHEM,Kaveri Chemicals Limited,Scheme Of Arrangement,DEMERGER,MANDATORY,10,2026-12-11,2026-12-11,,,,,,,YES,Share ratio for the new company must be taken from the scheme document
+TRIVENIBLD-20261215-UNK,TRIVENIBLD,Triveni Builders Limited,Capital Reduction,UNKNOWN,NEEDS_REVIEW,10,2026-12-15,2026-12-15,,,,,,,YES,Purpose not recognised: 'Capital Reduction'

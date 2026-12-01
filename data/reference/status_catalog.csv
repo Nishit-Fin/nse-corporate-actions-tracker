@@ -1,0 +1,16 @@
+status,area,is_break,severity,what_it_means,next_action
+MATCHED,Credits,NO,,Custodian credited exactly what was expected,None
+PENDING_NOT_DUE,Credits,NO,,No credit yet but it is not due,Check again after the expected credit date
+MISSING_CREDIT,Credits,YES,HIGH,Credit is past its due date and has not arrived,Raise a claim with the custodian or registrar; confirm the holding on record date
+CASH_SHORT,Credits,YES,HIGH,Less cash received than expected,Check the rate and holding used by the paying agent; claim the shortfall
+CASH_OVER,Credits,YES,MEDIUM,More cash received than expected,Confirm before using the cash; it may be reversed
+TDS_NOT_DEDUCTED,Credits,YES,MEDIUM,Gross dividend paid where 10% TDS was due,Tell the client the tax was not withheld; confirm PAN and residency details with the registrar
+TDS_WRONGLY_DEDUCTED,Credits,YES,MEDIUM,TDS was taken although the year's dividends are under the threshold,Ask the registrar to check the threshold; the client can claim the tax back in the return
+SHARE_QTY_MISMATCH,Credits,YES,HIGH,Shares credited differ from the entitlement,Recheck the ratio and fractional rounding; ask the custodian to correct the credit
+UNEXPECTED_CREDIT,Credits,YES,HIGH,Credit for a client who did not hold on the record date,Check for a trade around the record date; hold the cash and return it if not due
+INSTRUCTED,Elections,NO,,Client instruction received and within entitlement,Submit before the internal deadline
+OVER_ELECTED,Elections,YES,HIGH,Client asked for more than their entitlement,Go back to the client before submitting; only the entitled quantity can be applied
+CHASE_URGENT,Elections,YES,HIGH,No instruction and our deadline is days away,Call the client today; explain the default outcome and the value at stake
+AWAITING_INSTRUCTION,Elections,NO,,No instruction yet; deadline is not close,Send a reminder before the urgent window
+MISSED_DEFAULT_APPLIED,Elections,YES,MEDIUM,Deadline passed with no instruction so the default applied,Record the outcome and tell the client what happened
+TERMS_MISSING,Elections,YES,MEDIUM,Offer dates or prices are not set up yet,Get the letter of offer and add the terms to voluntary_event_terms.csv

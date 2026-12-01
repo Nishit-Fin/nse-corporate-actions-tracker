@@ -1,0 +1,18 @@
+record_date,symbol,company,event_type,category,purpose,clients_holding,status,event_id
+2026-08-28,INDUSCABLE,Indus Cables Limited,CASH_DIVIDEND,MANDATORY,Annual General Meeting/Dividend - Rs 4 Per Share,5,Breaks open,INDUSCABLE-20260828-DIV
+2026-09-18,KESTRELGRD,Kestrel Grid Limited,CASH_DIVIDEND,MANDATORY,Interim Dividend - Rs 8 Per Share,4,Breaks open,KESTRELGRD-20260918-DIV
+2026-09-25,VEDHAPHARM,Vedha Pharma Limited,CASH_DIVIDEND,MANDATORY,Final Dividend - Rs 2.50 Per Share And Special Dividend - Re 1 Per Share,5,Breaks open,VEDHAPHARM-20260925-DIV
+2026-10-09,ORBITALSAT,Orbital Satcom Limited,BONUS,MANDATORY,Bonus 1:2,5,Fully credited,ORBITALSAT-20261009-BON
+2026-10-16,TARANGBATT,Tarang Batteries Limited,SPLIT,MANDATORY,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,3,Fully credited,TARANGBATT-20261016-SPL
+2026-10-30,PRAYAGFOOD,Prayag Foods Limited,CONSOLIDATION,MANDATORY,Consolidation Of Shares - From Re 1/- Per Share To Rs 10/- Per Share,5,Fully credited,PRAYAGFOOD-20261030-CON
+2026-11-06,ORBITALSAT,Orbital Satcom Limited,CASH_DIVIDEND,MANDATORY,Interim Dividend - Re 0.50 Per Share,5,Breaks open,ORBITALSAT-20261106-DIV
+2026-11-06,SAHYADRICE,Sahyadri Cements Limited,BUYBACK,VOLUNTARY,Buy Back,5,Election closed,SAHYADRICE-20261106-BBK
+2026-11-13,MERIDIANFN,Meridian Finserv Limited,RIGHTS,VOLUNTARY,Rights 1:6 @ Premium Rs 140/-,5,"Election open, our deadline 2026-12-02",MERIDIANFN-20261113-RTS
+2026-11-13,VEDHAPHARM,Vedha Pharma Limited,BONUS,MANDATORY,Bonus 3:5,5,Breaks open,VEDHAPHARM-20261113-BON
+2026-11-20,KESTRELGRD,Kestrel Grid Limited,CASH_DIVIDEND,MANDATORY,Interim Dividend - Rs 6 Per Share,4,Awaiting credit,KESTRELGRD-20261120-DIV
+2026-11-20,ZENITHTEX,Zenith Textiles Limited,RIGHTS,VOLUNTARY,Rights 1:4 @ Premium Rs 30/-,4,Offer terms missing,ZENITHTEX-20261120-RTS
+2026-11-27,HIMGIRIPOW,Himgiri Power Limited,CASH_DIVIDEND,MANDATORY,Dividend - Rs 12 Per Share,5,Awaiting credit,HIMGIRIPOW-20261127-DIV
+2026-12-04,NOVALOGIX,Novalogix Limited,MEETING,INFO_ONLY,Extra Ordinary General Meeting,5,"Information only, no entitlement",NOVALOGIX-20261204-MTG
+2026-12-08,DHRUVAUTO,Dhruv Auto Limited,RIGHTS,VOLUNTARY,Rights 3:20 @ Rs 410/-,4,"Election open, our deadline 2026-12-28",DHRUVAUTO-20261208-RTS
+2026-12-11,KAVERICHEM,Kaveri Chemicals Limited,DEMERGER,MANDATORY,Scheme Of Arrangement,3,Needs review: Share ratio for the new company must be taken from the scheme document,KAVERICHEM-20261211-DEM
+2026-12-15,TRIVENIBLD,Triveni Builders Limited,UNKNOWN,NEEDS_REVIEW,Capital Reduction,3,Needs review: Purpose not recognised: 'Capital Reduction',TRIVENIBLD-20261215-UNK

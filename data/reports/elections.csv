@@ -1,0 +1,19 @@
+event_id,symbol,event_type,client_id,held_qty,eligible_qty,issue_price,buyback_price,last_price,offer_closes,internal_deadline,days_to_deadline,election,elected_qty,status,default_if_no_reply,value_at_stake_inr,next_action
+MERIDIANFN-20261113-RTS,MERIDIANFN,RIGHTS,C1004,2153,358,150.0,,212.4,2026-12-04,2026-12-02,1.0,,,CHASE_URGENT,Rights lapse,22339.0,Call the client today; explain the default outcome and the value at stake
+MERIDIANFN-20261113-RTS,MERIDIANFN,RIGHTS,C1005,963,160,150.0,,212.4,2026-12-04,2026-12-02,1.0,,,CHASE_URGENT,Rights lapse,9984.0,Call the client today; explain the default outcome and the value at stake
+MERIDIANFN-20261113-RTS,MERIDIANFN,RIGHTS,C1003,364,60,150.0,,212.4,2026-12-04,2026-12-02,1.0,SUBSCRIBE,110.0,OVER_ELECTED,Rights lapse,3744.0,Go back to the client before submitting; only the entitled quantity can be applied
+ZENITHTEX-20261120-RTS,ZENITHTEX,RIGHTS,C1002,3875,968,40.0,,,,,,,,TERMS_MISSING,Rights lapse,0.0,Get the letter of offer and add the terms to voluntary_event_terms.csv
+ZENITHTEX-20261120-RTS,ZENITHTEX,RIGHTS,C1004,2153,538,40.0,,,,,,,,TERMS_MISSING,Rights lapse,0.0,Get the letter of offer and add the terms to voluntary_event_terms.csv
+ZENITHTEX-20261120-RTS,ZENITHTEX,RIGHTS,C1005,450,112,40.0,,,,,,,,TERMS_MISSING,Rights lapse,0.0,Get the letter of offer and add the terms to voluntary_event_terms.csv
+ZENITHTEX-20261120-RTS,ZENITHTEX,RIGHTS,C1006,3689,922,40.0,,,,,,,,TERMS_MISSING,Rights lapse,0.0,Get the letter of offer and add the terms to voluntary_event_terms.csv
+DHRUVAUTO-20261208-RTS,DHRUVAUTO,RIGHTS,C1002,3483,522,410.0,,468.0,2026-12-30,2026-12-28,27.0,,,AWAITING_INSTRUCTION,Rights lapse,30276.0,Send a reminder before the urgent window
+DHRUVAUTO-20261208-RTS,DHRUVAUTO,RIGHTS,C1004,2314,347,410.0,,468.0,2026-12-30,2026-12-28,27.0,,,AWAITING_INSTRUCTION,Rights lapse,20126.0,Send a reminder before the urgent window
+DHRUVAUTO-20261208-RTS,DHRUVAUTO,RIGHTS,C1005,1617,242,410.0,,468.0,2026-12-30,2026-12-28,27.0,,,AWAITING_INSTRUCTION,Rights lapse,14036.0,Send a reminder before the urgent window
+SAHYADRICE-20261106-BBK,SAHYADRICE,BUYBACK,C1002,3384,3384,,1450.0,1281.0,2026-11-23,2026-11-21,-10.0,TENDER,1692.0,INSTRUCTED,Shares not tendered,114379.0,Submit before the internal deadline
+SAHYADRICE-20261106-BBK,SAHYADRICE,BUYBACK,C1001,2554,2554,,1450.0,1281.0,2026-11-23,2026-11-21,-10.0,TENDER,2554.0,INSTRUCTED,Shares not tendered,86325.0,Submit before the internal deadline
+SAHYADRICE-20261106-BBK,SAHYADRICE,BUYBACK,C1003,2495,2495,,1450.0,1281.0,2026-11-23,2026-11-21,-10.0,,,MISSED_DEFAULT_APPLIED,Shares not tendered,84331.0,Record the outcome and tell the client what happened
+SAHYADRICE-20261106-BBK,SAHYADRICE,BUYBACK,C1005,2154,2154,,1450.0,1281.0,2026-11-23,2026-11-21,-10.0,,,MISSED_DEFAULT_APPLIED,Shares not tendered,72805.0,Record the outcome and tell the client what happened
+SAHYADRICE-20261106-BBK,SAHYADRICE,BUYBACK,C1004,1988,1988,,1450.0,1281.0,2026-11-23,2026-11-21,-10.0,,,MISSED_DEFAULT_APPLIED,Shares not tendered,67194.0,Record the outcome and tell the client what happened
+MERIDIANFN-20261113-RTS,MERIDIANFN,RIGHTS,C1001,2655,442,150.0,,212.4,2026-12-04,2026-12-02,1.0,SUBSCRIBE,442.0,INSTRUCTED,Rights lapse,27581.0,Submit before the internal deadline
+MERIDIANFN-20261113-RTS,MERIDIANFN,RIGHTS,C1002,2431,405,150.0,,212.4,2026-12-04,2026-12-02,1.0,RENOUNCE,405.0,INSTRUCTED,Rights lapse,25272.0,Submit before the internal deadline
+DHRUVAUTO-20261208-RTS,DHRUVAUTO,RIGHTS,C1001,505,75,410.0,,468.0,2026-12-30,2026-12-28,27.0,SUBSCRIBE,75.0,INSTRUCTED,Rights lapse,4350.0,Submit before the internal deadline
